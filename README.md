@@ -1,6 +1,6 @@
 # GEX Calculation Reference
 
-This repo shows the exact flow/process we use (industry standard).
+This repo shows the flow/process formulas we use (industry standard).
 
 NOT included:
 - Proprietary data fetching
